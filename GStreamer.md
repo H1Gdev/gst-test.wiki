@@ -2,7 +2,8 @@
 
 [GStreamer](https://gstreamer.freedesktop.org/)
 
-[GStreamer Git](https://cgit.freedesktop.org/gstreamer/)
+~~[GStreamer Git](https://cgit.freedesktop.org/gstreamer/)~~<br>
+[GStreamer Git](https://gitlab.freedesktop.org/gstreamer)
 
 [GStreamer GitHub mirrors](https://github.com/GStreamer)
 
