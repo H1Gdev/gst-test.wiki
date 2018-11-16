@@ -1,0 +1,19 @@
+# [FFmpeg](https://www.ffmpeg.org/)
+
+## video to image
+`$ ffmpeg -i video.mp4 -r 30 image_%04d.jpg`
+
+#### global options
+#### input options
+#### output options
+* `-vcodec png | mjpeg`
+* `-vf scale=3840:-1`
+
+## image to video
+`$ ffmpeg -r 30 -i image_%04d.jpg -r 30 video.mp4`
+
+#### global options
+#### input options
+#### output options
+* `-vcodec libx264`
+* `-pix_fmt yuv420p`
