@@ -14,6 +14,7 @@
 
 #### global options
 #### input options
+* `-start_number <NUMBER>`
 #### output options
 * `-vcodec libx264`
 * `-pix_fmt yuv420p`
