@@ -18,3 +18,10 @@
 #### output options
 * `-vcodec libx264`
 * `-pix_fmt yuv420p`
+
+## YUV to JPEG
+`$ ffmpeg -video_size <WIDTH>x<HEIGHT> -pixel_format nv12 -i image_nv12.yuv image_nv12.jpg`
+
+#### global options
+#### input options
+#### output options
