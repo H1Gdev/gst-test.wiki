@@ -20,8 +20,10 @@
 * `-pix_fmt yuv420p`
 
 ## YUV to JPEG
-`$ ffmpeg -video_size <WIDTH>x<HEIGHT> -pixel_format nv12 -i image_nv12.yuv image_nv12.jpg`
+`$ ffmpeg -i image.yuv image.jpg`
 
 #### global options
 #### input options
+* `-video_size <WIDTH>x<HEIGHT>`
+* `-pixel_format nv12`
 #### output options
