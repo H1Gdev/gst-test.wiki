@@ -24,6 +24,6 @@
 
 #### global options
 #### input options
-* `-video_size <WIDTH>x<HEIGHT>`
-* `-pixel_format nv12`
+* `-s <WIDTH>x<HEIGHT>`
+* `-pix_fmt nv12`
 #### output options
