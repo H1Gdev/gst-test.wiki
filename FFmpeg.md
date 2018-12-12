@@ -27,3 +27,11 @@
 * `-s <WIDTH>x<HEIGHT>`
 * `-pix_fmt nv12`
 #### output options
+
+## video to video
+`$ ffmpeg -i video.mp4 out.mp4`
+
+#### global options
+#### input options
+#### output options
+* `-vf reverse -af areverse`
