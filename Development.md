@@ -13,7 +13,7 @@
 
 # Template
 
-[Templates for applications and plugins](https://cgit.freedesktop.org/gstreamer/gst-template/)
+[Templates for applications and plugins](https://gitlab.freedesktop.org/gstreamer/gst-template/)
 ```
 gst-template
 │  .gitmodules
@@ -148,7 +148,7 @@ gst-template
 
 [Android tutorials](https://gstreamer.freedesktop.org/documentation/tutorials/android/)
 
-1. Source code is [examples/tutorials/android](https://cgit.freedesktop.org/gstreamer/gst-docs/).
+1. Source code is [examples/tutorials/android](https://gitlab.freedesktop.org/gstreamer/gst-docs/).
 2. Add **gstAndroidRoot** in gradle.properties.
 3. ~~Update the following in build.gradle each projects. ([Bug 797070](https://bugzilla.gnome.org/show_bug.cgi?id=797070))~~
 
@@ -157,8 +157,8 @@ gst-template
 [prebuilt binaries](https://gstreamer.freedesktop.org/data/pkg/android/)
 
 `<ABI>/share/gst-android`
-* [data/ndk-build](https://cgit.freedesktop.org/gstreamer/cerbero/)
-* [sys/androidmedia](https://cgit.freedesktop.org/gstreamer/gst-plugins-bad/)
+* [data/ndk-build](https://gitlab.freedesktop.org/gstreamer/cerbero/)
+* [sys/androidmedia](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/)
 
 ### Plugin
 
