@@ -50,11 +50,11 @@ Query
 
 [GStreamer Plug-ins splitup](https://gstreamer.freedesktop.org/documentation/splitup.html)
 
-* Core [gstreamer/plugins/elements](https://cgit.freedesktop.org/gstreamer/gstreamer/)
-* Base [gst-plugins-base](https://cgit.freedesktop.org/gstreamer/gst-plugins-base/)
-* Good [gst-plugins-good](https://cgit.freedesktop.org/gstreamer/gst-plugins-good/)
-* Ugly [gst-plugins-ugly](https://cgit.freedesktop.org/gstreamer/gst-plugins-ugly/)
-* Bad [gst-plugins-bad](https://cgit.freedesktop.org/gstreamer/gst-plugins-bad/)
+* Core [gstreamer/plugins/elements](https://gitlab.freedesktop.org/gstreamer/gstreamer/)
+* Base [gst-plugins-base](https://gitlab.freedesktop.org/gstreamer/gst-plugins-base/)
+* Good [gst-plugins-good](https://gitlab.freedesktop.org/gstreamer/gst-plugins-good/)
+* Ugly [gst-plugins-ugly](https://gitlab.freedesktop.org/gstreamer/gst-plugins-ugly/)
+* Bad [gst-plugins-bad](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/)
 
 [List of Elements and Plugins](https://gstreamer.freedesktop.org/documentation/plugins.html)
 
