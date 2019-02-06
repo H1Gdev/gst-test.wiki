@@ -23,6 +23,7 @@ ffmpeg -r 30 -i image_%04d.jpg -r 30 video.mp4
 #### output options
 * `-vcodec libx264`
 * `-pix_fmt yuv420p`
+* `-t <TIME_SECOND>`
 
 ## YUV to JPEG
 ```shell
