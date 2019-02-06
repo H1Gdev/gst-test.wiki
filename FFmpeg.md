@@ -19,6 +19,7 @@ ffmpeg -r 30 -i image_%04d.jpg -r 30 video.mp4
 #### global options
 #### input options
 * `-start_number <NUMBER>`
+* `-loop 1`
 #### output options
 * `-vcodec libx264`
 * `-pix_fmt yuv420p`
