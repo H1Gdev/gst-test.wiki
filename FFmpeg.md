@@ -45,4 +45,5 @@ ffmpeg -i video.mp4 out.mp4
 #### input options
 * `-ss <TIME_SECOND>`
 #### output options
+* `-t <TIME_SECOND>`
 * `-vf reverse -af areverse`
