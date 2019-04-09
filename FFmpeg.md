@@ -47,3 +47,20 @@ ffmpeg -i video.mp4 out.mp4
 #### output options
 * `-t <TIME_SECOND>`
 * `-vf reverse -af areverse`
+
+## video concatenation
+```shell
+ffmpeg -f concat -safe 0 -i list.txt -c copy out.mp4
+```
+
+```txt
+# list.txt
+# Absolute path or Relative path from CD(not from list.txt file.).
+file '/path/to/video1.mp4'
+file '/path/to/video2.mp4'
+file '/path/to/video3.mp4'
+```
+
+#### global options
+#### input options
+#### output options
