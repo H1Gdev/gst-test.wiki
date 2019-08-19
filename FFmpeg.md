@@ -10,6 +10,7 @@ ffmpeg -i video.mp4 -r 30 image_%04d.jpg
 #### output options
 * `-vcodec png | mjpeg`
 * `-vf scale=3840:-1 -sws_flags bicubic`
+* `-qv 1`
 
 ## image to video
 ```shell
