@@ -9,7 +9,7 @@
 
 ### Setup
 
-use `Release`.
+use **Release**.
 
 * Configuration Properties
 	* Debugging
