@@ -9,6 +9,8 @@
 
 ### Setup
 
+use `Release`.
+
 * Configuration Properties
 	* Debugging
 		* Environment
