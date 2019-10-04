@@ -4,8 +4,8 @@
 
 ## NuGet
 
-* [opencv3](https://www.nuget.org/packages/opencv3/)
-* [opencv3.redist](https://www.nuget.org/packages/opencv3.redist/)
+* [opencv3.1](https://www.nuget.org/packages/opencv3.1/) [opencv3.1.redist](https://www.nuget.org/packages/opencv3.1.redist/)
+* [opencv3](https://www.nuget.org/packages/opencv3/) [opencv3.redist](https://www.nuget.org/packages/opencv3.redist/)
 
 ### Setup
 
