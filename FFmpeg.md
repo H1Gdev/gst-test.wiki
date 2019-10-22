@@ -47,6 +47,8 @@ ffmpeg -i video.mp4 out.mp4
 #### input options
 * `-ss <TIME_SECOND>`
 #### output options
+* `-b:a <AUDIO_BITRATE>`
+* `-b:v <VIDEO_BITRATE>`
 * `-t <TIME_SECOND>`
 * `-vf reverse -af areverse`
 
